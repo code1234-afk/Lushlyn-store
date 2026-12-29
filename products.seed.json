@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "name": "Lip Liner",
+    "category": "beauty",
+    "categoryLabel": "Beauty",
+    "description": "Available in assorted shades.",
+    "price": 300,
+    "tag": "Everyday beauty",
+    "image": "images/lip-liner.jpg",
+    "bg": "#f3e3de",
+    "stock": null,
+    "pricing": {
+      "bundles": [],
+      "bulk": null
+    }
+  },
+  {
+    "id": 2,
+    "name": "Hand Cream",
+    "category": "beauty",
+    "categoryLabel": "Beauty",
+    "description": "₦1,000 each. Half-dozen ₦5,000; dozen ₦9,500.",
+    "price": 1000,
+    "tag": "Skin care",
+    "image": "images/hand-cream.jpg",
+    "bg": "#eee6d9",
+    "stock": null,
+    "pricing": {
+      "bundles": [
+        {
+          "size": 12,
+          "price": 9500
+        },
+        {
+          "size": 6,
+          "price": 5000
+        }
+      ],
+      "bulk": null
+    }
+  },
+  {
+    "id": 3,
+    "name": "Matte Lipstick",
+    "category": "beauty",
+    "categoryLabel": "Beauty",
+    "description": "Miss Lovely Professional matte lipstick.",
+    "price": 1000,
+    "tag": "Beauty pick",
+    "image": "images/lipstick.jpg",
+    "bg": "#f3e7e4",
+    "stock": null,
+    "pricing": {
+      "bundles": [],
+      "bulk": null
+    }
+  },
+  {
+    "id": 4,
+    "name": "Phone Suction Holder",
+    "category": "essentials",
+    "categoryLabel": "Ladies’ essentials",
+    "description": "₦1,000 each. Special price: ₦800 each when you buy 3 or more.",
+    "price": 1000,
+    "tag": "Phone accessory",
+    "image": "images/phone-suction-holder.jpg",
+    "bg": "#f1e3e7",
+    "stock": null,
+    "pricing": {
+      "bundles": [],
+      "bulk": {
+        "minQty": 3,
+        "unitPrice": 800
+      }
+    }
+  },
+  {
+    "id": 5,
+    "name": "2-in-1 Necklace",
+    "category": "essentials",
+    "categoryLabel": "Ladies’ essentials",
+    "description": "Stainless-steel necklace set.",
+    "price": 2000,
+    "tag": "Simple sparkle",
+    "image": "images/necklace.jpg",
+    "bg": "#f2e4df",
+    "stock": null,
+    "pricing": {
+      "bundles": [],
+      "bulk": null
+    }
+  },
+  {
+    "id": 6,
+    "name": "Alarm Clock",
+    "category": "essentials",
+    "categoryLabel": "Ladies’ essentials",
+    "description": "A cute everyday alarm clock.",
+    "price": 4500,
+    "tag": "Everyday essential",
+    "image": "images/alarm-clock.jpg",
+    "bg": "#eee8dc",
+    "stock": null,
+    "pricing": {
+      "bundles": [],
+      "bulk": null
+    }
+  },
+  {
+    "id": 7,
+    "name": "Headbands",
+    "category": "essentials",
+    "categoryLabel": "Ladies’ essentials",
+    "description": "₦500 each. Colours: purple, white, black, red, sky blue, lilac, pink and brown.",
+    "price": 500,
+    "tag": "Colourful picks",
+    "image": "images/headbands.jpg",
+    "bg": "#f1e3e7",
+    "stock": null,
+    "pricing": {
+      "bundles": [],
+      "bulk": null
+    }
+  },
+  {
+    "id": 8,
+    "name": "Decorative Hair Clips",
+    "category": "essentials",
+    "categoryLabel": "Ladies’ essentials",
+    "description": "Cute assorted decorative hair clips.",
+    "price": 2000,
+    "tag": "Hair accessories",
+    "image": "images/hair-clips.jpg",
+    "bg": "#f2e4df",
+    "stock": null,
+    "pricing": {
+      "bundles": [],
+      "bulk": null
+    }
+  }
+]
