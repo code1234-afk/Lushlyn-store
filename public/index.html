@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#fbf7f3" />
+  <meta name="description" content="Shop beauty favourites, reusable water bottles and everyday ladies' essentials at Lushlyn." />
+  <title>Lushlyn — Little things, lovely living</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="announcement">A little something lovely for your everyday <span>♡</span></div>
+
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Lushlyn home">lushlyn<span>.</span></a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#shop" data-nav-category="all" class="active">Shop all</a>
+      <a href="#shop" data-nav-category="beauty">Beauty</a>
+      <a href="#shop" data-nav-category="bottles">Water bottles</a>
+      <a href="#shop" data-nav-category="essentials">Ladies’ essentials</a>
+    </nav>
+    <div class="header-actions">
+      <a class="account-link" href="account.html">Account</a>
+      <button class="icon-button search-toggle" aria-label="Focus product search" title="Search products">⌕</button>
+      <button class="cart-trigger" id="openCart" aria-label="Open shopping bag">
+        <span class="bag-icon">♧</span><span class="cart-word">Bag</span><span class="cart-count" id="cartCount">0</span>
+      </button>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> THE LUSHLYN EDIT</p>
+        <h1>Little things.<br><em>Lovely</em> living.</h1>
+        <p class="hero-description">Your everyday dose of feel-good finds — beauty favourites, pretty hydration and the essentials that make life a little sweeter.</p>
+        <a class="primary-button" href="#shop">Explore the collection <span>↗</span></a>
+        <div class="hero-note"><span class="note-heart">♡</span><span>Curated with care.<br>Picked for your everyday.</span></div>
+      </div>
+      <div class="hero-art" aria-label="Illustration of beauty and everyday essentials">
+        <div class="hero-orbit orbit-one"></div>
+        <div class="hero-orbit orbit-two"></div>
+        <div class="hero-sun"></div>
+        <div class="hero-label label-top">A LITTLE GLOW</div>
+        <div class="hero-label label-bottom">A LOT OF YOU ♡</div>
+        <div class="hero-product product-bottle"><div class="bottle-cap"></div><div class="bottle-neck"></div><div class="bottle-body"><span>daily<br>glow</span></div></div>
+        <div class="hero-product product-tumbler"><div class="tumbler-lid"></div><div class="tumbler-straw"></div><div class="tumbler-body"><span>sip<br>pretty</span></div></div>
+        <div class="hero-flower flower-one">✿</div><div class="hero-flower flower-two">✿</div>
+        <div class="hero-sparkle sparkle-one">✧</div><div class="hero-sparkle sparkle-two">✦</div>
+      </div>
+    </section>
+
+    <section class="category-strip" aria-label="Shop categories">
+      <button class="category-tile tile-beauty" data-category="beauty">
+        <span class="category-symbol">✿</span><span><strong>Beauty</strong><small>Little rituals, big glow</small></span><span class="tile-arrow">↗</span>
+      </button>
+      <button class="category-tile tile-bottles" data-category="bottles">
+        <span class="category-symbol">♧</span><span><strong>Water bottles</strong><small>Hydrate in your own style</small></span><span class="tile-arrow">↗</span>
+      </button>
+      <button class="category-tile tile-essentials" data-category="essentials">
+        <span class="category-symbol">♡</span><span><strong>Ladies’ essentials</strong><small>Everyday, made lovely</small></span><span class="tile-arrow">↗</span>
+      </button>
+    </section>
+
+    <section class="shop-section" id="shop">
+      <div class="section-heading">
+        <div><p class="eyebrow">THE GOOD STUFF</p><h2>Find your <em>favourites.</em></h2></div>
+        <p class="section-intro">Thoughtful little picks for your beauty shelf, your bag and everywhere in between.</p>
+      </div>
+      <div class="shop-toolbar">
+        <div class="filter-tabs" role="group" aria-label="Filter products">
+          <button class="filter-tab selected" data-filter="all">All picks</button>
+          <button class="filter-tab" data-filter="beauty">Beauty</button>
+          <button class="filter-tab" data-filter="bottles">Water bottles</button>
+          <button class="filter-tab" data-filter="essentials">Ladies’ essentials</button>
+        </div>
+        <div class="shop-tools">
+          <label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Search the store…" aria-label="Search products"></label>
+          <select id="sortSelect" aria-label="Sort products"><option value="featured">Featured</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option><option value="az">Name: A to Z</option></select>
+        </div>
+      </div>
+      <div class="product-grid" id="productGrid" aria-live="polite"></div>
+      <div class="empty-state" id="emptyState" hidden><span>♡</span><h3>No matches just yet</h3><p>Try another search or browse all of our lovely finds.</p><button class="text-button" id="resetFilters">Show all products ↗</button></div>
+      <p class="catalogue-note">Product photos and prices are based on the catalogue shared by Lushlyn. Water bottles will be added when their photos and prices are available.</p>
+    </section>
+
+    <section class="promise-section">
+      <div class="promise-mark">l<span>♡</span></div>
+      <div><p class="eyebrow">A LITTLE NOTE FROM US</p><h2>Make room for <em>lovely.</em></h2><p>From your morning routine to your on-the-go moments, Lushlyn is here for the little things that help you feel like you.</p></div>
+      <a class="outline-button" href="#shop">Shop Lushlyn <span>↗</span></a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-main">
+      <div class="footer-brand"><a class="brand" href="#home">lushlyn<span>.</span></a><p>Little things, lovely living.<br>Curated essentials for your everyday.</p></div>
+      <div class="footer-links"><strong>Explore</strong><a href="#shop" data-footer-filter="all">Shop all</a><a href="#shop" data-footer-filter="beauty">Beauty</a><a href="#shop" data-footer-filter="bottles">Water bottles</a><a href="#shop" data-footer-filter="essentials">Ladies’ essentials</a></div>
+      <div class="footer-links"><strong>Need a hand?</strong><a href="https://wa.me/2349025471562" target="_blank" rel="noopener">Chat with Lushlyn on WhatsApp</a><a href="mailto:heylushlyn@gmail.com">Email Lushlyn</a><a href="#contact-note">Ordering information</a><a href="#home">Back to top ↑</a></div>
+      <div class="footer-signoff"><span>♡</span><p>Thanks for stopping by.<br>Come back for something lovely.</p></div>
+    </div>
+    <div class="footer-bottom"><span>© <span id="year"></span> Lushlyn. All rights reserved.</span><span>Made for the little things.</span></div>
+    <p class="contact-note" id="contact-note">WhatsApp orders: +234 902 547 1562. Water bottle collection coming soon. Online payment will be enabled after Lushlyn sets up its Paystack account.</p>
+  </footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping bag" aria-hidden="true">
+    <div class="drawer-header"><div><p class="eyebrow">YOUR LITTLE FINDS</p><h2>Your bag <span id="drawerCount">(0)</span></h2></div><button class="close-button" id="closeCart" aria-label="Close shopping bag">×</button></div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-empty" id="cartEmpty"><span>♡</span><h3>Your bag is waiting</h3><p>Add something lovely to get started.</p><button class="primary-button" id="continueShopping">Explore the store ↗</button></div>
+    <div class="drawer-footer" id="drawerFooter">
+      <div class="subtotal-row"><span>Subtotal</span><strong id="cartSubtotal">₦0</strong></div>
+      <p class="shipping-note">Delivery fees, if any, can be confirmed when your order is arranged.</p>
+      <button class="checkout-button" id="checkoutButton">Continue to order <span>↗</span></button>
+      <p class="secure-note">♡ Your order details will be prepared for WhatsApp.</p>
+    </div>
+  </aside>
+
+  <section class="checkout-modal" id="checkoutModal" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle" aria-hidden="true">
+    <button class="close-button modal-close" id="closeCheckout" aria-label="Close order form">×</button>
+    <p class="eyebrow">ONE LAST LITTLE THING</p>
+    <h2 id="checkoutTitle">Let’s get your order <em>started.</em></h2>
+    <p class="modal-intro">Choose WhatsApp ordering or pay securely online. Delivery fees are confirmed by Lushlyn.</p>
+    <form id="checkoutForm">
+      <label>Your name<input name="customerName" autocomplete="name" required placeholder="e.g. Ada Okafor"></label>
+      <label>Phone number<input name="phone" type="tel" autocomplete="tel" required placeholder="e.g. 08012345678"></label>
+      <label>Email address<input name="email" type="email" autocomplete="email" required placeholder="you@example.com"></label>
+      <label>Delivery area / address<textarea name="address" autocomplete="street-address" required rows="3" placeholder="Where should your order go?"></textarea></label>
+      <fieldset class="payment-options"><legend>How would you like to order?</legend><label class="payment-choice"><input type="radio" name="paymentMethod" value="whatsapp" checked><span><strong>WhatsApp order</strong><small>Send your order to Lushlyn and confirm payment with the team.</small></span></label><label class="payment-choice"><input type="radio" name="paymentMethod" value="paystack"><span><strong>Pay online</strong><small>Pay securely by card, bank transfer or other available Paystack methods.</small></span></label></fieldset>
+      <label>Extra note <span class="optional">(optional)</span><textarea name="note" rows="2" placeholder="Colour preference, delivery note, etc."></textarea></label>
+      <button type="submit" class="checkout-button" id="placeOrderButton">Continue <span>↗</span></button>
+    </form>
+    <p class="form-message" id="formMessage" role="status"></p>
+  </section>
+
+  <script src="pricing.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

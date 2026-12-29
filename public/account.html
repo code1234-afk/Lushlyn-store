@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Your account · Lushlyn</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<main class="account-page">
+  <a href="index.html">← Back to the shop</a>
+
+  <section id="authPanel" hidden>
+    <p class="hint" id="gateNote" hidden>Create a free account or sign in to browse the Lushlyn store.</p>
+    <form id="loginForm">
+      <h1>Sign in</h1>
+      <label>Email<input id="loginEmail" type="email" autocomplete="email" required></label>
+      <label>Password<input id="loginPassword" type="password" autocomplete="current-password" required></label>
+      <button type="submit">Sign in</button>
+      <button type="button" class="text-button" data-show="forgotForm">Forgot your password?</button>
+      <button type="button" class="text-button" data-show="signupForm">New here? Create an account</button>
+    </form>
+
+    <form id="signupForm" hidden>
+      <h1>Create an account</h1>
+      <p class="hint">Save items to your wishlist and get a reminder when they're still waiting for you.</p>
+      <label>Your name<input id="signupName" type="text" autocomplete="name" required maxlength="80"></label>
+      <label>Email<input id="signupEmail" type="email" autocomplete="email" required></label>
+      <label>Password (at least 8 characters)<input id="signupPassword" type="password" autocomplete="new-password" minlength="8" required></label>
+      <label class="check"><input id="signupReminders" type="checkbox" checked> Email me wishlist reminders (you can turn these off anytime)</label>
+      <button type="submit">Create account</button>
+      <button type="button" class="text-button" data-show="loginForm">Already have an account? Sign in</button>
+    </form>
+
+    <form id="forgotForm" hidden>
+      <h1>Reset your password</h1>
+      <label>Email<input id="forgotEmail" type="email" autocomplete="email" required></label>
+      <button type="submit">Send reset link</button>
+      <button type="button" class="text-button" data-show="loginForm">Back to sign in</button>
+    </form>
+
+    <form id="resetForm" hidden>
+      <h1>Choose a new password</h1>
+      <label>New password (at least 8 characters)<input id="resetPassword" type="password" autocomplete="new-password" minlength="8" required></label>
+      <button type="submit">Set new password</button>
+    </form>
+
+    <p id="authMessage" class="hint" role="status"></p>
+  </section>
+
+  <section id="accountPanel" hidden>
+    <h1>Hello, <span id="accountName"></span></h1>
+    <label class="check"><input id="remindersToggle" type="checkbox"> Email me wishlist reminders</label>
+    <h2>Your wishlist</h2>
+    <div id="wishlist"></div>
+    <button id="logoutButton" type="button" class="secondary">Sign out</button>
+  </section>
+</main>
+<script src="account.js"></script>
+</body>
+</html>

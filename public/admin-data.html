@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Orders and customers · Lushlyn admin</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<main class="admin-data">
+  <p><a href="admin.html">← Back to products</a></p>
+  <p id="signInNotice" hidden>Please <a href="admin.html">sign in on the admin page</a> first.</p>
+  <section id="dataPanel" hidden>
+    <h1>Backup</h1>
+    <p>Download a copy of the whole database. Keep it somewhere outside the server.</p>
+    <button id="backupButton" type="button">Download backup</button>
+    <p id="backupMessage" role="status"></p>
+    <h1>Orders</h1>
+    <div id="orders">Loading…</div>
+    <h1>Customers</h1>
+    <div id="customers">Loading…</div>
+  </section>
+</main>
+<script src="admin-data.js"></script>
+</body>
+</html>

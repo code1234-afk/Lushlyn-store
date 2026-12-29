@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lushlyn Admin</title>
+  <style>
+    body { font-family: system-ui, sans-serif; background: #faf6f3; color: #2d2420; margin: 0; padding: 24px; }
+    main { max-width: 760px; margin: 0 auto; }
+    h1 { font-size: 24px; margin: 0 0 16px; }
+    h2 { font-size: 18px; margin: 28px 0 12px; }
+    .panel { background: #fff; border-radius: 12px; padding: 20px; box-shadow: 0 1px 4px rgba(0,0,0,.08); }
+    .admin-card { background: #fff; border-radius: 12px; padding: 18px; margin-bottom: 16px; box-shadow: 0 1px 4px rgba(0,0,0,.08); display: grid; gap: 10px; }
+    label { display: grid; gap: 4px; font-size: 13px; color: #6b5a52; }
+    input, select, textarea { font: inherit; padding: 8px 10px; border: 1px solid #d8cbc4; border-radius: 8px; color: #2d2420; }
+    textarea { min-height: 60px; }
+    button { font: inherit; padding: 10px 16px; border: 0; border-radius: 8px; background: #2d2420; color: #fff; cursor: pointer; justify-self: start; }
+    button.danger { background: #fff; color: #b3261e; border: 1px solid #b3261e; }
+    button.secondary { background: #fff; color: #2d2420; border: 1px solid #d8cbc4; }
+    .row { display: flex; gap: 10px; align-items: center; justify-content: space-between; }
+    .message { min-height: 20px; font-size: 14px; color: #2e7d32; }
+    .message.error { color: #b3261e; }
+    .hint { font-size: 13px; color: #6b5a52; margin: 0; }
+    .color-editor { display:grid; gap:10px; }
+    .color-rows { display:grid; gap:8px; }
+    .color-row { display:grid; grid-template-columns:minmax(0,1fr) 54px 105px auto; gap:8px; align-items:center; }
+    .color-row input[type="color"] { width:54px; height:38px; padding:3px; }
+    .color-row button { padding:8px 10px; }
+    @media(max-width:480px) { .color-row { grid-template-columns:minmax(0,1fr) 48px; } .color-row label { grid-column:1/-1; } .color-row button { grid-column:1/-1; } }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body>
+<main>
+  <p class="admin-nav"><a href="admin-data.html">Orders, customers and backups →</a></p>
+  <section id="loginPanel" class="panel" hidden>
+    <h1>Lushlyn admin</h1>
+    <form id="loginForm" class="admin-card">
+      <label>Admin password<input id="password" type="password" autocomplete="current-password" required></label>
+      <button type="submit">Sign in</button>
+      <p id="loginMessage" class="message error"></p>
+    </form>
+  </section>
+
+  <section id="adminPanel" hidden>
+    <div class="row">
+      <h1>Products</h1>
+      <button id="logout" class="secondary" type="button">Sign out</button>
+    </div>
+    <p id="message" class="message"></p>
+    <p class="hint">Changes go live on the store straight away. Photo links must be https links or a path starting with <code>images/</code>.</p>
+
+    <h2>Add a product</h2>
+    <div id="newProduct"></div>
+
+    <h2>Current products</h2>
+    <div id="productList"></div>
+  </section>
+</main>
+<script src="admin.js"></script>
+</body>
+</html>
