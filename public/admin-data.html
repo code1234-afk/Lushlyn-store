@@ -1,26 +1,27 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Orders and customers · Lushlyn admin</title>
-  <link rel="stylesheet" href="styles.css" />
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#302624">
+  <title>Orders & customers · Lushlyn Admin</title><link rel="stylesheet" href="admin-dashboard.css">
 </head>
-<body>
-<main class="admin-data">
-  <p><a href="admin.html">← Back to products</a></p>
-  <p id="signInNotice" hidden>Please <a href="admin.html">sign in on the admin page</a> first.</p>
-  <section id="dataPanel" hidden>
-    <h1>Backup</h1>
-    <p>Download a copy of the whole database. Keep it somewhere outside the server.</p>
-    <button id="backupButton" type="button">Download backup</button>
-    <p id="backupMessage" role="status"></p>
-    <h1>Orders</h1>
-    <div id="orders">Loading…</div>
-    <h1>Customers</h1>
-    <div id="customers">Loading…</div>
-  </section>
-</main>
-<script src="admin-data.js"></script>
+<body class="admin-shell">
+  <header class="admin-topbar"><a class="admin-brand" href="admin.html"><span class="brand-mark">L</span><span>Lushlyn<small>STORE MANAGEMENT</small></span></a><div class="topbar-right"><span class="admin-status"><i></i> Admin workspace</span><a class="button button-quiet" href="admin.html">Products</a></div></header>
+  <div class="admin-layout">
+    <aside class="admin-sidebar" aria-label="Admin navigation">
+      <p class="nav-caption">WORKSPACE</p><a class="nav-link" href="admin.html"><span>▦</span> Overview & products</a><a class="nav-link" href="admin.html#add-product"><span>＋</span> Add a product</a><a class="nav-link active" href="#orders"><span>▤</span> Orders</a><a class="nav-link" href="#customers"><span>♙</span> Customers</a><a class="nav-link" href="#backup"><span>↧</span> Backups</a>
+      <div class="sidebar-note"><strong>Customer care matters.</strong><p>Review orders and customer accounts in one organized workspace.</p></div><a class="store-link" href="/">← View storefront</a>
+    </aside>
+    <main class="admin-main">
+      <p id="signInNotice" class="notice-card" hidden>Please <a href="admin.html">sign in on the admin page</a> first.</p>
+      <section id="dataPanel" hidden>
+        <div class="page-heading"><div><span class="eyebrow">STORE ACTIVITY</span><h1>Orders & customers</h1><p>Review customer activity and keep a safe copy of your store data.</p></div></div>
+        <section class="data-section" id="orders-section"><div class="section-heading"><div><span class="eyebrow">SALES</span><h2>Orders</h2><p>Orders placed through the online checkout.</p></div></div><div class="table-wrap" id="orders">Loading orders…</div></section>
+        <section class="data-section" id="customers-section"><div class="section-heading"><div><span class="eyebrow">COMMUNITY</span><h2>Customers</h2><p>People who have created customer accounts on Lushlyn.</p></div></div><div class="table-wrap" id="customers">Loading customers…</div></section>
+        <section class="data-section backup-card" id="backup-section"><div><span class="eyebrow">DATA SAFETY</span><h2>Database backup</h2><p>Download a copy of your store database and keep it somewhere safe.</p></div><button id="backupButton" class="button button-primary" type="button">Download backup ↓</button><p id="backupMessage" role="status"></p></section>
+        <p class="footnote">Lushlyn Admin · Manage with care.</p>
+      </section>
+    </main>
+  </div>
+  <script src="admin-data.js"></script>
 </body>
 </html>
